@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Exquisite Flowers – Elegant Flowers Boutique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Promotion Bar -->
+    <div class="promo-bar">
+        ✨ Free Express Same-Day Delivery on orders above ₹1499 | Use Code: ELEGANTGOLD ✨
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                Elegant<span>Flowers</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop Flowers</a>
+                <a href="shop.html?category=occasions">Occasions</a>
+                <a href="admin.html">Admin Panel</a>
+                <a href="#about">Our Story</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search roses, lilies...">
+                    <button><i class="fa fa-search"></i></button>
+                </div>
+                <button class="action-btn" onclick="window.location.href='wishlist.html'"><i class="fa-regular fa-heart"></i><span class="badge">0</span></button>
+                <button class="action-btn" id="cart-toggle"><i class="fa fa-shopping-bag"></i><span class="badge" id="cart-badge" style="display:none;">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="section-container">
+        <div class="shop-layout">
+            
+            <!-- Filters Sidebar -->
+            <aside class="filter-sidebar">
+                <div class="filter-widget">
+                    <h3 class="filter-title">Categories</h3>
+                    <ul class="filter-list">
+                        <li><label><input type="checkbox" checked> Roses</label></li>
+                        <li><label><input type="checkbox"> Jasmine</label></li>
+                        <li><label><input type="checkbox"> Lily</label></li>
+                        <li><label><input type="checkbox"> Lotus</label></li>
+                        <li><label><input type="checkbox"> Orchids</label></li>
+                        <li><label><input type="checkbox"> Marigold</label></li>
+                        <li><label><input type="checkbox"> Wedding Flowers</label></li>
+                    </ul>
+                </div>
+
+                <div class="filter-widget">
+                    <h3 class="filter-title">Price Range</h3>
+                    <div class="range-slider">
+                        <input type="range" min="300" max="5000" value="2500" style="width:100%; accent-color:var(--pink-dark);">
+                        <div class="range-values">
+                            <span>Min: ₹300</span>
+                            <span>Max: ₹5000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-widget">
+                    <h3 class="filter-title">Occasion</h3>
+                    <ul class="filter-list">
+                        <li><label><input type="checkbox"> Birthday Bouquets</label></li>
+                        <li><label><input type="checkbox"> Anniversary Bouquets</label></li>
+                        <li><label><input type="checkbox"> Custom Bouquets</label></li>
+                        <li><label><input type="checkbox"> Festival Flowers</label></li>
+                    </ul>
+                </div>
+
+                <div class="filter-widget">
+                    <h3 class="filter-title">Ratings</h3>
+                    <ul class="filter-list">
+                        <li><label><input type="checkbox"> 4 Stars &amp; Above</label></li>
+                        <li><label><input type="checkbox"> 3 Stars &amp; Above</label></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Product Grid & Sorting -->
+            <div>
+                <!-- Top sorting bar -->
+                <div style="background-color: var(--primary-white); padding: 15px 25px; border-radius: 15px; box-shadow: var(--shadow-soft); display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border: 1px solid rgba(220,180,185,0.1);">
+                    <div style="font-size: 0.95rem; color: var(--text-medium);">Showing <strong>4</strong> of 24 beautiful products</div>
+                    <div style="display: flex; gap: 15px; align-items: center;">
+                        <span style="font-size: 0.85rem; color: var(--text-medium); font-weight: 500;">Sort By:</span>
+                        <select style="padding: 8px 15px; border-radius: 20px; border: 1px solid var(--border-color); font-family: inherit; font-size: 0.85rem; color: var(--text-dark); background-color: var(--primary-white);">
+                            <option>Popularity</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest Arrivals</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card" data-id="1">
+                        <span class="product-badge sale">Sale</span>
+                        <button class="product-wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="product-img-container">
+                            <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=500&q=80" alt="Blushing Rose Bouquet">
+                            <div class="product-overlay">
+                                <button class="overlay-action"><i class="fa fa-eye"></i> Quick View</button>
+                                <button class="overlay-action"><i class="fa fa-shopping-cart"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Roses</div>
+                            <h3 class="product-name"><a href="product-details.html?id=1">Blushing Rose Bouquet</a></h3>
+                            <div class="product-rating">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                <span>(124)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹1299.00</span>
+                                <span class="price-original">₹1599.00</span>
+                            </div>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="product-card" data-id="2">
+                        <button class="product-wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="product-img-container">
+                            <img src="https://images.unsplash.com/photo-1508784932217-4a72db352599?auto=format&fit=crop&w=500&q=80" alt="Serene Jasmine Vase">
+                            <div class="product-overlay">
+                                <button class="overlay-action"><i class="fa fa-eye"></i> Quick View</button>
+                                <button class="overlay-action"><i class="fa fa-shopping-cart"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Jasmine</div>
+                            <h3 class="product-name"><a href="product-details.html?id=2">Serene Jasmine Vase</a></h3>
+                            <div class="product-rating">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa-regular fa-star"></i>
+                                <span>(88)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹899.00</span>
+                                <span class="price-original">₹1099.00</span>
+                            </div>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="product-card" data-id="3">
+                        <span class="product-badge">New</span>
+                        <button class="product-wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="product-img-container">
+                            <img src="https://images.unsplash.com/photo-1502977249166-824b3a8a4d6d?auto=format&fit=crop&w=500&q=80" alt="Pure White Lily Symphony">
+                            <div class="product-overlay">
+                                <button class="overlay-action"><i class="fa fa-eye"></i> Quick View</button>
+                                <button class="overlay-action"><i class="fa fa-shopping-cart"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Lily</div>
+                            <h3 class="product-name"><a href="product-details.html?id=3">Pure White Lily Symphony</a></h3>
+                            <div class="product-rating">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                                <span>(145)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹1499.00</span>
+                                <span class="price-original">₹1799.00</span>
+                            </div>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="product-card" data-id="4">
+                        <button class="product-wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <div class="product-img-container">
+                            <img src="https://images.unsplash.com/photo-1587334206506-697667d54127?auto=format&fit=crop&w=500&q=80" alt="Golden Marigold Garland">
+                            <div class="product-overlay">
+                                <button class="overlay-action"><i class="fa fa-eye"></i> Quick View</button>
+                                <button class="overlay-action"><i class="fa fa-shopping-cart"></i> Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Marigold</div>
+                            <h3 class="product-name"><a href="product-details.html?id=4">Golden Marigold Garland</a></h3>
+                            <div class="product-rating">
+                                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa-regular fa-star"></i>
+                                <span>(210)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹499.00</span>
+                                <span class="price-original">₹599.00</span>
+                            </div>
+                            <button class="add-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Pagination -->
+                <div style="display: flex; justify-content: center; gap: 10px; margin-top: 50px;">
+                    <button style="border: 1px solid var(--border-color); background-color: var(--primary-white); padding: 8px 16px; border-radius: 8px; cursor: pointer; color: var(--text-medium); font-weight: 500;"><i class="fa fa-arrow-left"></i> Prev</button>
+                    <button style="border: 1px solid var(--pink-dark); background-color: var(--soft-pink); color: var(--pink-dark); padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600;">1</button>
+                    <button style="border: 1px solid var(--border-color); background-color: var(--primary-white); padding: 8px 16px; border-radius: 8px; cursor: pointer; color: var(--text-medium);">2</button>
+                    <button style="border: 1px solid var(--border-color); background-color: var(--primary-white); padding: 8px 16px; border-radius: 8px; cursor: pointer; color: var(--text-medium);">3</button>
+                    <button style="border: 1px solid var(--border-color); background-color: var(--primary-white); padding: 8px 16px; border-radius: 8px; cursor: pointer; color: var(--text-medium); font-weight: 500;">Next <i class="fa fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">Elegant<span>Flowers</span></div>
+                <p>Premium floral boutique providing freshly sourced flowers, custom bridal sets, and daily decorative items wrapped in golden sophistication.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Our Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="shop.html?category=Roses">Roses & Carnations</a></li>
+                    <li><a href="shop.html?category=Lilies">Aromatic Lilies</a></li>
+                    <li><a href="shop.html?category=Orchids">Exotic Orchids</a></li>
+                    <li><a href="shop.html?category=Festive">Festival Marigolds</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="#faq">Frequently Asked Questions</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                    <li><a href="#delivery">Same-Day Delivery Cities</a></li>
+                    <li><a href="#returns">Refund & Return Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive news, special coupon codes, and floral decor guides.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>&copy; 2026 Elegant Flowers. All Rights Reserved.</div>
+            <div>Designed with Elegance &amp; Gold Accents</div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Panel -->
+    <div class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <div class="cart-title">My Cart</div>
+            <button class="close-cart" id="close-cart"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <div style="text-align:center; padding:50px 0; color:var(--text-light);">Your cart is empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal:</span>
+                <span id="cart-subtotal-val">₹0.00</span>
+            </div>
+            <div class="cart-actions">
+                <a href="checkout.html" class="btn-primary" style="text-align: center;">Proceed To Checkout</a>
+                <a href="shop.html" class="btn-secondary" style="text-align: center;" onclick="document.querySelector('#cart-panel').classList.remove('open');">Continue Shopping</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal Back Drop -->
+    <div class="modal-backdrop" id="quickview-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-quickview"><i class="fa fa-times"></i></button>
+            <div class="quickview-layout">
+                <div class="quickview-images">
+                    <div class="quickview-main-img">
+                        <img src="" alt="Main Product Image" id="quickview-main-img-element">
+                    </div>
+                    <div class="quickview-thumbs"></div>
+                </div>
+                <div class="quickview-details">
+                    <div class="product-category" style="margin-bottom: 5px;">Roses</div>
+                    <h2>Blushing Rose Bouquet</h2>
+                    <div class="product-rating" style="justify-content: flex-start; margin-bottom: 15px;">
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                        <span style="color:var(--text-light); margin-left:8px;">(124 Reviews)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price" style="color:var(--text-dark); font-size:1.6rem; font-weight:600;">₹1299.00</span>
+                        <span class="price-original" style="text-decoration:line-through; color:var(--text-light); margin-left:10px; font-size:1.2rem;">₹1599.00</span>
+                    </div>
+                    <p class="desc">A beautiful combination of fresh premium roses wrapped in standard gold lining sheets.</p>
+                    <div class="options">
+                        <div class="option-title">Size Options</div>
+                        <div class="size-btns">
+                            <button class="size-btn active">Standard (12 Stems)</button>
+                            <button class="size-btn">Deluxe (24 Stems)</button>
+                            <button class="size-btn">Premium (36 Stems)</button>
+                        </div>
+                    </div>
+                    <div class="quickview-actions" style="margin-top: 25px;">
+                        <div class="qty-selector">
+                            <button class="qty-btn" onclick="adjustQty(-1)"><i class="fa fa-minus"></i></button>
+                            <input type="text" class="qty-input" value="1" readonly>
+                            <button class="qty-btn" onclick="adjustQty(1)"><i class="fa fa-plus"></i></button>
+                        </div>
+                        <button class="add-cart-btn" style="flex-grow: 1; padding: 12px 0;">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

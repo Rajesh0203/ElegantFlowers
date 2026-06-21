@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation – Elegant Flowers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                Elegant<span>Flowers</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop Flowers</a>
+                <a href="shop.html?category=occasions">Occasions</a>
+                <a href="admin.html">Admin Panel</a>
+                <a href="#about">Our Story</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search roses, lilies...">
+                    <button><i class="fa fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="section-container" style="max-width: 800px; text-align: center;">
+        
+        <div id="confirmation-view-success" style="display: none;">
+            <div style="width: 80px; height: 80px; background-color: var(--light-green); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; font-size: 2.5rem; color: var(--green-medium); border: 2px solid var(--green-dark);">
+                <i class="fa fa-check"></i>
+            </div>
+            
+            <h1 style="font-size: 3rem; margin-bottom: 10px;">Payment Successful!</h1>
+            <p style="color: var(--text-medium); font-size: 1.1rem; margin-bottom: 40px;">Thank you for your order. Your transaction has been verified successfully via Razorpay.</p>
+
+            <div class="checkout-card" style="text-align: left; margin-bottom: 40px;">
+                <h3 style="border-bottom: 1px solid var(--border-color); padding-bottom: 15px; margin-bottom: 20px;">Order Details (ID: <span id="success-order-id">EF987452</span>)</h3>
+                
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.95rem;">
+                        <span style="color: var(--text-light);">Customer Name:</span>
+                        <strong style="color: var(--text-dark);">Rajesh Kumar</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.95rem;">
+                        <span style="color: var(--text-light);">Shipping Address:</span>
+                        <strong style="color: var(--text-dark); text-align: right;">Flat 405, Gold Orchid Apartments, MG Road, Bangalore</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.95rem;">
+                        <span style="color: var(--text-light);">Delivery Date &amp; Slot:</span>
+                        <strong style="color: var(--text-dark);">22-June-2026 (5:00 PM - 8:00 PM)</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.95rem;">
+                        <span style="color: var(--text-light);">Total Amount Paid:</span>
+                        <strong style="color: var(--gold-dark); font-size: 1.1rem;">₹1,169.00</strong>
+                    </div>
+                </div>
+
+                <!-- Order Status Tracker -->
+                <div style="margin-top: 40px; border-top: 1px solid var(--border-color); padding-top: 30px;">
+                    <h4 style="margin-bottom: 20px; font-size: 1rem;">Order Status Tracker</h4>
+                    <div style="display: flex; justify-content: space-between; position: relative;">
+                        <div style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 2;">
+                            <div style="width: 24px; height: 24px; border-radius: 50%; background-color: var(--green-medium); color:#fff; font-size: 0.75rem; display: flex; align-items: center; justify-content: center;"><i class="fa fa-check"></i></div>
+                            <span style="font-size: 0.75rem; margin-top: 8px; font-weight: 600;">Placed</span>
+                        </div>
+                        <div style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 2;">
+                            <div style="width: 24px; height: 24px; border-radius: 50%; background-color: var(--green-medium); color:#fff; font-size: 0.75rem; display: flex; align-items: center; justify-content: center;"><i class="fa fa-check"></i></div>
+                            <span style="font-size: 0.75rem; margin-top: 8px; font-weight: 600;">Paid</span>
+                        </div>
+                        <div style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 2;">
+                            <div style="width: 24px; height: 24px; border-radius: 50%; background-color: var(--pink-medium); color:#fff; font-size: 0.75rem; display: flex; align-items: center; justify-content: center;"><i class="fa-solid fa-arrows-spin"></i></div>
+                            <span style="font-size: 0.75rem; margin-top: 8px;">Processing</span>
+                        </div>
+                        <div style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 2; opacity: 0.5;">
+                            <div style="width: 24px; height: 24px; border-radius: 50%; background-color: var(--border-color); color:#fff; font-size: 0.75rem; display: flex; align-items: center; justify-content: center;"></div>
+                            <span style="font-size: 0.75rem; margin-top: 8px;">Shipped</span>
+                        </div>
+                        <div style="display: flex; flex-direction: column; align-items: center; position: relative; z-index: 2; opacity: 0.5;">
+                            <div style="width: 24px; height: 24px; border-radius: 50%; background-color: var(--border-color); color:#fff; font-size: 0.75rem; display: flex; align-items: center; justify-content: center;"></div>
+                            <span style="font-size: 0.75rem; margin-top: 8px;">Delivered</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 20px; justify-content: center;">
+                <button class="btn-primary" style="background-color: var(--gold-dark); border-color: var(--gold-dark);" onclick="alert('Downloading Invoice PDF...');"><i class="fa fa-download"></i> Download Invoice</button>
+                <a href="index.html" class="btn-secondary">Return Home</a>
+            </div>
+        </div>
+
+        <div id="confirmation-view-failed" style="display: none;">
+            <div style="width: 80px; height: 80px; background-color: var(--soft-pink); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; font-size: 2.5rem; color: var(--pink-dark); border: 2px solid var(--pink-dark);">
+                <i class="fa fa-times"></i>
+            </div>
+            
+            <h1 style="font-size: 3rem; margin-bottom: 10px;">Payment Failed</h1>
+            <p style="color: var(--text-medium); font-size: 1.1rem; margin-bottom: 40px;">Unfortunately, your bank or payment gateway rejected the request. Please try again.</p>
+
+            <div style="display: flex; gap: 20px; justify-content: center;">
+                <a href="checkout.html" class="btn-primary">Retry Payment</a>
+                <a href="index.html" class="btn-secondary">Back to Home</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">Elegant<span>Flowers</span></div>
+                <p>Premium floral boutique providing freshly sourced flowers, custom bridal sets, and daily decorative items wrapped in golden sophistication.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script to check status query param -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const status = urlParams.get('status');
+            const orderId = urlParams.get('orderId');
+
+            if (status === 'success') {
+                document.getElementById('confirmation-view-success').style.display = 'block';
+                if(orderId) {
+                    document.getElementById('success-order-id').innerText = orderId;
+                }
+            } else {
+                document.getElementById('confirmation-view-failed').style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

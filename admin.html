@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard – Elegant Flowers Control Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="background-color: #f7f3f3;">
+
+    <div class="admin-layout">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="admin-sidebar">
+            <h2 onclick="window.location.href='index.html'" style="cursor:pointer;">Elegant<span>Admin</span></h2>
+            <ul class="admin-nav">
+                <li><a href="#" class="active" onclick="switchAdminTab('dashboard')"><i class="fa fa-chart-line"></i> Dashboard</a></li>
+                <li><a href="#" onclick="switchAdminTab('categories')"><i class="fa fa-tags"></i> Categories</a></li>
+                <li><a href="#" onclick="switchAdminTab('products')"><i class="fa fa-boxes-stacked"></i> Products</a></li>
+                <li><a href="#" onclick="switchAdminTab('orders')"><i class="fa fa-truck"></i> Orders</a></li>
+                <li><a href="#" onclick="switchAdminTab('coupons')"><i class="fa fa-ticket"></i> Coupons</a></li>
+                <li><a href="#" onclick="switchAdminTab('reports')"><i class="fa fa-file-invoice-dollar"></i> Reports</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="admin-main">
+            
+            <!-- Admin Top Bar -->
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+                <div>
+                    <h1 id="admin-view-title" style="font-size: 2.2rem; font-family: var(--font-heading);">Dashboard Analytics</h1>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Real-time overview of your boutique flower operations</p>
+                </div>
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <span style="font-size: 0.9rem; font-weight: 600; color: var(--text-dark);">System Admin</span>
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=80" alt="Admin" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- TAB 1: DASHBOARD -->
+            <div class="admin-tab-view" id="admin-dashboard-view">
+                <!-- Stats Grid -->
+                <div class="admin-stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-label">Total Sales</span>
+                        <div class="stat-value">₹1,48,930</div>
+                        <div class="stat-trend up"><i class="fa fa-arrow-trend-up"></i> +12% this week</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Total Orders</span>
+                        <div class="stat-value">118</div>
+                        <div class="stat-trend up"><i class="fa fa-arrow-trend-up"></i> +8% this week</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Delivered Orders</span>
+                        <div class="stat-value">96</div>
+                        <div class="stat-trend up" style="color: var(--green-medium);"><i class="fa fa-circle-check"></i> 81% success rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Pending Orders</span>
+                        <div class="stat-value">22</div>
+                        <div class="stat-trend down" style="color: var(--gold-dark);"><i class="fa fa-clock"></i> Action required</div>
+                    </div>
+                </div>
+
+                <!-- Recent Orders and Analytics Table -->
+                <div style="background-color: var(--primary-white); border-radius: 20px; padding: 30px; box-shadow: var(--shadow-soft); border: 1px solid var(--border-color);">
+                    <h3 style="margin-bottom: 20px; font-family: var(--font-heading);">Recent Active Orders</h3>
+                    <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border-color); text-align: left; color: var(--text-medium); font-weight: 600;">
+                                <th style="padding: 12px 10px;">Order ID</th>
+                                <th style="padding: 12px 10px;">Customer</th>
+                                <th style="padding: 12px 10px;">Amount</th>
+                                <th style="padding: 12px 10px;">Payment</th>
+                                <th style="padding: 12px 10px;">Delivery Slot</th>
+                                <th style="padding: 12px 10px;">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border-color); color: var(--text-medium);">
+                                <td style="padding: 12px 10px; font-weight:600; color: var(--text-dark);">EF987452</td>
+                                <td style="padding: 12px 10px;">Rajesh Kumar</td>
+                                <td style="padding: 12px 10px;">₹1,169.00</td>
+                                <td style="padding: 12px 10px;"><span style="color: var(--green-dark); font-weight:600;">Paid (Razorpay)</span></td>
+                                <td style="padding: 12px 10px;">22-Jun Evening</td>
+                                <td style="padding: 12px 10px;"><span style="background-color: var(--gold-light); color: var(--gold-dark); padding: 4px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600;">Processing</span></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border-color); color: var(--text-medium);">
+                                <td style="padding: 12px 10px; font-weight:600; color: var(--text-dark);">EF987451</td>
+                                <td style="padding: 12px 10px;">Anita Rao</td>
+                                <td style="padding: 12px 10px;">₹899.00</td>
+                                <td style="padding: 12px 10px;"><span style="color: var(--green-dark); font-weight:600;">Paid (Card)</span></td>
+                                <td style="padding: 12px 10px;">23-Jun Morning</td>
+                                <td style="padding: 12px 10px;"><span style="background-color: var(--light-green); color: var(--green-dark); padding: 4px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600;">Shipped</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 2: CATEGORY MANAGEMENT -->
+            <div class="admin-tab-view" id="admin-categories-view" style="display:none;">
+                <button class="btn-primary" style="margin-bottom: 25px;" onclick="alert('Category Add Popup');"><i class="fa fa-plus"></i> Add New Category</button>
+                <div style="background-color: var(--primary-white); border-radius: 20px; padding: 30px; border: 1px solid var(--border-color);">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border-color); text-align: left;">
+                                <th style="padding: 12px;">Category Name</th>
+                                <th style="padding: 12px;">Slug / ID</th>
+                                <th style="padding: 12px;">Active Status</th>
+                                <th style="padding: 12px; text-align: right;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td style="padding: 12px; font-weight:600;">Roses</td>
+                                <td style="padding: 12px;">roses</td>
+                                <td style="padding: 12px; color: var(--green-medium);"><i class="fa fa-check-circle"></i> Active</td>
+                                <td style="padding: 12px; text-align: right;">
+                                    <button style="border:none; background:none; color:var(--gold-dark); margin-right:10px; cursor:pointer;"><i class="fa fa-edit"></i> Edit</button>
+                                    <button style="border:none; background:none; color:var(--pink-dark); cursor:pointer;"><i class="fa fa-trash"></i> Delete</button>
+                                </td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td style="padding: 12px; font-weight:600;">Jasmine</td>
+                                <td style="padding: 12px;">jasmine</td>
+                                <td style="padding: 12px; color: var(--green-medium);"><i class="fa fa-check-circle"></i> Active</td>
+                                <td style="padding: 12px; text-align: right;">
+                                    <button style="border:none; background:none; color:var(--gold-dark); margin-right:10px; cursor:pointer;"><i class="fa fa-edit"></i> Edit</button>
+                                    <button style="border:none; background:none; color:var(--pink-dark); cursor:pointer;"><i class="fa fa-trash"></i> Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 3: PRODUCT MANAGEMENT -->
+            <div class="admin-tab-view" id="admin-products-view" style="display:none;">
+                <button class="btn-primary" style="margin-bottom: 25px;" onclick="alert('Mock: Open Multiple Image Uploader Form');"><i class="fa fa-plus"></i> Add New Product</button>
+                <div style="background-color: var(--primary-white); border-radius: 20px; padding: 30px; border: 1px solid var(--border-color);">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border-color); text-align: left;">
+                                <th style="padding: 12px;">Product</th>
+                                <th style="padding: 12px;">Category</th>
+                                <th style="padding: 12px;">Price</th>
+                                <th style="padding: 12px;">Stock</th>
+                                <th style="padding: 12px; text-align: right;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td style="padding: 12px; display:flex; align-items:center; gap:10px;">
+                                    <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=50&q=80" style="border-radius:5px; width:40px; height:40px; object-fit:cover;">
+                                    <strong>Blushing Rose Bouquet</strong>
+                                </td>
+                                <td style="padding: 12px;">Roses</td>
+                                <td style="padding: 12px;">₹1,299.00</td>
+                                <td style="padding: 12px;">45 Bouquet sets</td>
+                                <td style="padding: 12px; text-align: right;">
+                                    <button style="border:none; background:none; color:var(--gold-dark); margin-right:10px; cursor:pointer;"><i class="fa fa-edit"></i> Edit</button>
+                                    <button style="border:none; background:none; color:var(--pink-dark); cursor:pointer;"><i class="fa fa-trash"></i> Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 4: ORDERS -->
+            <div class="admin-tab-view" id="admin-orders-view" style="display:none;">
+                <div style="background-color: var(--primary-white); border-radius: 20px; padding: 30px; border: 1px solid var(--border-color);">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border-color); text-align: left;">
+                                <th style="padding: 12px;">Order ID</th>
+                                <th style="padding: 12px;">Customer</th>
+                                <th style="padding: 12px;">Slot Scheduled</th>
+                                <th style="padding: 12px;">Status</th>
+                                <th style="padding: 12px; text-align: right;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td style="padding: 12px; font-weight:600;">EF987452</td>
+                                <td style="padding: 12px;">Rajesh Kumar</td>
+                                <td style="padding: 12px;">22-Jun Evening (Same-day)</td>
+                                <td style="padding: 12px;">
+                                    <select onchange="showNotification('Order status updated successfully!')" style="padding:6px; border-radius:5px; font-family:inherit;">
+                                        <option value="pending">Pending</option>
+                                        <option value="processing" selected>Processing</option>
+                                        <option value="shipped">Shipped</option>
+                                        <option value="delivered">Delivered</option>
+                                        <option value="cancelled">Cancelled</option>
+                                    </select>
+                                </td>
+                                <td style="padding: 12px; text-align: right;">
+                                    <button class="btn-secondary" style="padding: 6px 12px; font-size:0.75rem;" onclick="alert('Opening details for Rajesh Kumar order...');">View Details</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TAB 5: COUPONS -->
+            <div class="admin-tab-view" id="admin-coupons-view" style="display:none;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                    <div style="background-color: var(--primary-white); border-radius: 20px; padding: 30px; border: 1px solid var(--border-color);">
+                        <h3 style="margin-bottom: 20px; font-family: var(--font-heading);">Create Coupon</h3>
+                        <form onsubmit="event.preventDefault(); showNotification('Coupon created successfully!'); this.reset();">
+                            <div style="margin-bottom: 15px;">
+                                <label style="display:block; font-size:0.8rem; font-weight:600; margin-bottom:5px;">Coupon Code</label>
+                                <input type="text" placeholder="FESTIVAL20" required style="width:100%; padding:10px; border:1px solid var(--border-color); border-radius:6px;">
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <label style="display:block; font-size:0.8rem; font-weight:600; margin-bottom:5px;">Discount Value</label>
+                                <input type="number" placeholder="20" required style="width:100%; padding:10px; border:1px solid var(--border-color); border-radius:6px;">
+                            </div>
+                            <div style="margin-bottom: 15px;">
+                                <label style="display:block; font-size:0.8rem; font-weight:600; margin-bottom:5px;">Discount Type</label>
+                                <select style="width:100%; padding:10px; border:1px solid var(--border-color); border-radius:6px; font-family:inherit;">
+                                    <option value="percent">Percentage (%)</option>
+                                    <option value="flat">Flat Amount (₹)</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn-primary" style="width:100%;">Generate Coupon</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 6: REPORTS -->
+            <div class="admin-tab-view" id="admin-reports-view" style="display:none;">
+                <div style="display: flex; gap: 15px; margin-bottom: 30px;">
+                    <button class="btn-primary" id="export-excel-btn"><i class="fa-solid fa-file-excel"></i> Export to Excel</button>
+                    <button class="btn-secondary" id="export-pdf-btn"><i class="fa-solid fa-file-pdf"></i> Export to PDF</button>
+                </div>
+                <div style="background-color: var(--primary-white); border-radius: 20px; padding: 30px; border: 1px solid var(--border-color);">
+                    <h3 style="margin-bottom: 20px; font-family: var(--font-heading);">Monthly Sales Statement</h3>
+                    <table style="width:100%; border-collapse: collapse;" id="sales-report-table">
+                        <thead>
+                            <tr style="border-bottom: 2px solid var(--border-color); text-align: left;">
+                                <th style="padding:12px;">Month</th>
+                                <th style="padding:12px;">Orders</th>
+                                <th style="padding:12px;">Coupon Discounts</th>
+                                <th style="padding:12px;">Revenue Generated</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td style="padding:12px; font-weight:600;">June 2026</td>
+                                <td style="padding:12px;">118</td>
+                                <td style="padding:12px;">₹8,490.00</td>
+                                <td style="padding:12px; font-weight:600; color:var(--green-dark);">₹1,48,930.00</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td style="padding:12px; font-weight:600;">May 2026</td>
+                                <td style="padding:12px;">102</td>
+                                <td style="padding:12px;">₹6,150.00</td>
+                                <td style="padding:12px; font-weight:600; color:var(--green-dark);">₹1,24,500.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+        function switchAdminTab(tabName) {
+            // Hide all views
+            document.querySelectorAll(".admin-tab-view").forEach(view => {
+                view.style.display = "none";
+            });
+            // Remove active class from nav
+            document.querySelectorAll(".admin-nav a").forEach(nav => {
+                nav.classList.remove("active");
+            });
+
+            // Show target view
+            document.getElementById(`admin-${tabName}-view`).style.display = "block";
+            // Find target element inside nav
+            event.currentTarget.classList.add("active");
+
+            // Set title
+            let title = "Dashboard Analytics";
+            if (tabName === 'categories') title = "Category Management";
+            if (tabName === 'products') title = "Product Inventory";
+            if (tabName === 'orders') title = "Fulfillment Center";
+            if (tabName === 'coupons') title = "Promotional Coupons";
+            if (tabName === 'reports') title = "Financial Reports";
+            
+            document.getElementById("admin-view-title").innerText = title;
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
